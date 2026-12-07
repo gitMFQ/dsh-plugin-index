@@ -77,12 +77,12 @@
       },
       "versions": [
         {
-          "version": "0.2.2-rc.5+commit.5222d74",
-          "publishTimestamp": 1796551382,
+          "version": "0.2.2-rc.5+commit.58b9452",
+          "publishTimestamp": 1796614854,
           "source": {
             "type": "git",
             "url": "https://gitee.com/iJetLi/deepseek-harness-codearts",
-            "commit": "5222d74b0806b53f54fe9961071efda2ee46fc48"
+            "commit": "58b94521adc8af0f1fe20ee62154eb942d3a78eb"
           },
           "engines": {
             "dsh": "^0.1.2-rc.1 || ^0.1.7-rc.2 || ^0.2.0-rc.1 || ^0.2.1-rc.2 || ^0.2.2-rc.1"
